@@ -41,7 +41,7 @@ const parseSpreadsheetDate = (dateStr: string): Date | null => {
 
 const translations = {
   en: {
-    ppic: 'PPIC',
+    ppic: 'LOREAL',
     bestBase: 'BEST BASE',
     subtitle: 'Production & Inventory Real-time Intelligence',
     live: 'Live Sync Active',
